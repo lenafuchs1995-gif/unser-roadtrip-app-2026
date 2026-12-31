@@ -80,13 +80,39 @@ const stops = [
   {
     location: "Arizona",
     title: "Phoenix",
-    subtitle: "Hier holen wir unseren Camper ab.",
-    emoji: "🚐",
+    subtitle: "Hier erleben wir mit Blaine tolle Abenteuer.",
+    emoji: "☀️",
     map: { x: 430, y: 265, label: "Phoenix" },
     facts: [
-      ["🚐", "Unser neues Zuhause auf Rädern"],
+      ["🤝", "Zeit und Abenteuer mit Blaine"],
       ["🌵", "Saguaro-Kakteen wachsen hier wild"],
       ["☀️", "In der Sonne ist ein Hut besonders wichtig"]
+    ],
+    scene: "blaine"
+  },
+  {
+    location: "Arizona",
+    title: "Unser Haus mit Pool",
+    subtitle: "Hier wohnen wir – mit Pool und Whirlpool!",
+    emoji: "🏡",
+    map: { x: 448, y: 280, label: "Ferienhaus" },
+    facts: [
+      ["🏊", "Im kühlen Pool können wir schwimmen"],
+      ["♨️", "Im Whirlpool wird Entspannen besonders gemütlich"],
+      ["🌴", "Mit Blaine genießen wir den Sonnenschein"]
+    ],
+    scene: "house"
+  },
+  {
+    location: "Arizona",
+    title: "Unser Camper",
+    subtitle: "Danach geht unsere Reise auf Rädern weiter.",
+    emoji: "🚐",
+    map: { x: 420, y: 250, label: "Camper" },
+    facts: [
+      ["🚐", "Unser neues Zuhause auf Rädern"],
+      ["🗺️", "Von hier aus erkunden wir weitere Orte"],
+      ["🌅", "Jeden Abend kann ein neuer Platz warten"]
     ],
     scene: "camper"
   },
@@ -217,6 +243,34 @@ const scenes = {
         <circle cx="108" cy="-7" r="5" fill="#79b2bc"/>
       </g>
     </svg>`,
+  blaine: () => `
+    <svg viewBox="0 0 520 350" aria-label="Abenteuer in Phoenix mit Blaine">
+      <rect x="35" y="32" width="450" height="292" rx="145" fill="#f4d8a0"/>
+      <circle cx="410" cy="105" r="43" fill="#ffd264"/>
+      ${cactus(90, 235, 1)}
+      ${cactus(430, 250, .75)}
+      <path d="M35 275 Q260 220 485 275 L485 324 L35 324Z" fill="#d39b65"/>
+      <g transform="translate(150 155)">
+        ${person("#ef8e5b", "#173f49", 0)}
+        ${person("#6aa8b6", "#5b4b42", 150)}
+        <path d="M-20 155 Q80 125 180 155" fill="none" stroke="#a06f48" stroke-width="10"/>
+      </g>
+    </svg>`,
+  house: () => `
+    <svg viewBox="0 0 520 350" aria-label="Ferienhaus mit Pool und Whirlpool">
+      <rect x="35" y="32" width="450" height="292" rx="145" fill="#b9dde2"/>
+      <circle cx="405" cy="94" r="38" fill="#ffd264"/>
+      <rect x="115" y="115" width="290" height="155" rx="12" fill="#fff3d6"/>
+      <path d="M95 120 L260 55 L425 120Z" fill="#ef8e5b"/>
+      <rect x="205" y="180" width="110" height="90" rx="8" fill="#83b9c4"/>
+      <rect x="225" y="198" width="70" height="72" rx="35" fill="#61b4c3"/>
+      <rect x="85" y="210" width="150" height="82" rx="28" fill="#63b5c4"/>
+      <ellipse cx="160" cy="245" rx="58" ry="24" fill="#d8f1f2"/>
+      <rect x="353" y="222" width="96" height="70" rx="32" fill="#63b5c4"/>
+      <ellipse cx="401" cy="247" rx="36" ry="19" fill="#d8f1f2"/>
+      ${palm(90, 205)}
+      ${palm(425, 205)}
+    </svg>`,
   camper: () => `
     <svg viewBox="0 0 520 350" aria-label="Wohnmobil in der Wüste">
       <rect x="32" y="32" width="456" height="290" rx="145" fill="#f7dba4"/>
@@ -315,6 +369,17 @@ function cactus(x, y, scale) {
     <rect x="-9" y="0" width="18" height="75" rx="9" fill="#527f64"/>
     <path d="M-8 38 Q-38 38 -38 10" fill="none" stroke="#527f64" stroke-width="12"/>
     <path d="M10 52 Q38 52 38 25" fill="none" stroke="#527f64" stroke-width="12"/>
+  </g>`;
+}
+
+function person(shirt, hair, x) {
+  return `<g transform="translate(${x} 0)">
+    <circle cx="25" cy="45" r="28" fill="#d6a47a"/>
+    <path d="M0 40 Q25 3 50 40 Q48 18 25 10 Q2 18 0 40Z" fill="${hair}"/>
+    <path d="M-5 145 Q25 118 55 145 L58 190 H-8Z" fill="${shirt}"/>
+    <rect x="0" y="82" width="50" height="70" rx="18" fill="${shirt}"/>
+    <circle cx="16" cy="48" r="3" fill="#173f49"/>
+    <circle cx="34" cy="48" r="3" fill="#173f49"/>
   </g>`;
 }
 
