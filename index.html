@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unser großer Roadtrip</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <button class="sound-button" id="soundButton" type="button" aria-label="Vorlesefunktion">
+          <span aria-hidden="true">🔊</span>
+        </button>
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">🏕️</span>
+          <span>Unser Roadtrip</span>
+        </div>
+        <button class="reset-button" id="resetButton" type="button">Von vorne</button>
+      </header>
+
+      <section class="progress-area" aria-label="Reisefortschritt">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+          <div class="route-dots" id="routeDots"></div>
+        </div>
+        <p id="progressText">Etappe 1 von 9</p>
+      </section>
+
+      <section class="journey-card">
+        <div class="visual-panel">
+          <div class="illustration" id="illustration" aria-live="polite"></div>
+        </div>
+
+        <div class="content-panel">
+          <div class="eyebrow" id="eyebrow">San Francisco</div>
+          <h1 id="title">Los Angeles</h1>
+          <p class="subtitle" id="subtitle">Unser Abenteuer beginnt!</p>
+
+          <div class="fun-facts" id="funFacts"></div>
+
+          <div class="navigation">
+            <button class="nav-button back" id="backButton" type="button" disabled>
+              <span aria-hidden="true">←</span>
+              <span>Zurück</span>
+            </button>
+            <button class="nav-button next" id="nextButton" type="button">
+              <span>Weiter</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="map-card">
+        <div class="map-heading">
+          <div>
+            <span class="map-kicker">Unsere Karte</span>
+            <h2 id="mapTitle">Unterwegs im Westen</h2>
+          </div>
+          <span class="map-status" id="mapStatus">Aktueller Ort</span>
+        </div>
+
+        <div class="map" id="map" aria-label="Landkarte des Roadtrips">
+          <svg class="map-svg" viewBox="0 0 860 430" role="img" aria-label="Karte der Reisestation">
+            <path class="state-outline" d="M55 55 L175 39 L310 48 L445 62 L590 70 L760 61 L805 135 L787 235 L802 325 L725 370 L590 354 L445 365 L310 350 L175 362 L72 318 L42 220 Z" />
+            <path class="state-line" d="M175 39 L168 362 M310 48 L310 350 M445 62 L445 365 M590 70 L590 354 M720 65 L725 370" />
+            <path class="route-shadow" id="routeShadow" d="" />
+            <path class="route-line" id="routeLine" d="" />
+            <g id="mapMarkers"></g>
+          </svg>
+          <div class="map-pin" id="mapPin" aria-hidden="true">
+            <span id="pinEmoji">🎡</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
