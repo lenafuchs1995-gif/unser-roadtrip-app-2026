@@ -4,13 +4,65 @@ const stops = [
     title: "Flug von Frankfurt",
     subtitle: "Von Frankfurt über den Atlantik nach San Francisco!",
     emoji: "✈️",
-    map: { x: 170, y: 172, label: "San Francisco" },
+    map: { x: 170, y: 172, label: "20. März" },
     facts: [
       ["🇩🇪", "Der Flug startet am Flughafen Frankfurt"],
       ["🌎", "Wir fliegen über den Atlantik"],
       ["🏙️", "Ankommen werden wir in San Francisco"]
     ],
     scene: "plane"
+  },
+  {
+    location: "21. März",
+    title: "Presidio Tunnel Tops",
+    subtitle: "Der Park hat Spielplätze und Blick zur Golden Gate!",
+    emoji: "🌉",
+    map: { x: 150, y: 155, label: "Tunnel Tops" },
+    facts: [
+      ["🌿", "Ein ruhiger Park auf der überdachten Tunneldecke"],
+      ["🛝", "Große und kleine Spielplätze zum Klettern"],
+      ["🌉", "Mit Blick auf die Golden Gate Bridge"]
+    ],
+    scene: "park"
+  },
+  {
+    location: "21. März",
+    title: "Exploratorium",
+    subtitle: "Hier können wir Wissenschaft anfassen!",
+    emoji: "🧪",
+    map: { x: 188, y: 150, label: "Exploratorium" },
+    facts: [
+      ["🔬", "Viele Experimente zum Ausprobieren"],
+      ["📍", "Pier 15 am Embarcadero"],
+      ["🗓️", "Am Montag geschlossen – am Sonntag ist es offen"]
+    ],
+    scene: "science"
+  },
+  {
+    location: "21. März",
+    title: "Fisherman’s Wharf",
+    subtitle: "Soweit das Auge reicht: Hafen und Meer!",
+    emoji: "⚓",
+    map: { x: 180, y: 145, label: "Wharf" },
+    facts: [
+      ["🚢", "Boote und Schiffe liegen direkt am Pier"],
+      ["🦀", "Das Hafenviertel hat Geschäfte und Essen"],
+      ["🍦", "Eine leckere Pause ist nie weit"]
+    ],
+    scene: "wharf"
+  },
+  {
+    location: "21. März",
+    title: "Pier 39",
+    subtitle: "Die Seelöwen liegen faul in der Sonne.",
+    emoji: "🦭",
+    map: { x: 195, y: 138, label: "Pier 39" },
+    facts: [
+      ["🦭", "Echte Seelöwen auf den Bootsstegen"],
+      ["🔭", "Von der Promenade sieht man weit übers Meer"],
+      ["🍿", "Shops und Naschereien laden zum Entdecken"]
+    ],
+    scene: "seals"
   },
   {
     location: "San Francisco",
@@ -26,46 +78,7 @@ const stops = [
     scene: "arcade"
   },
   {
-    location: "San Francisco",
-    title: "Tunnel Tops",
-    subtitle: "Im Presidio gibt es Berge, Meer und Spiel!",
-    emoji: "🌉",
-    map: { x: 150, y: 155, label: "Tunnel Tops" },
-    facts: [
-      ["🌿", "Ein grüner Park über den Straßen"],
-      ["🛝", "Große und kleine Spielplätze zum Klettern"],
-      ["🌉", "Mit Blick auf die Golden Gate Bridge"]
-    ],
-    scene: "park"
-  },
-  {
-    location: "San Francisco",
-    title: "Fisherman’s Wharf",
-    subtitle: "Soweit das Auge reicht: Hafen und Meer!",
-    emoji: "⚓",
-    map: { x: 180, y: 145, label: "Wharf" },
-    facts: [
-      ["🚢", "Boote und Schiffe liegen direkt am Pier"],
-      ["🦀", "Hier riecht es manchmal nach frischem Essen"],
-      ["🍦", "Eine leckere Eispause ist nie weit"]
-    ],
-    scene: "wharf"
-  },
-  {
-    location: "San Francisco",
-    title: "Pier 39",
-    subtitle: "Die Seelöwen liegen faul in der Sonne.",
-    emoji: "🦭",
-    map: { x: 195, y: 138, label: "Pier 39" },
-    facts: [
-      ["🦭", "Achte auf die echte Seelöwen-Kolonie"],
-      ["🔭", "Von der Promenade sieht man weit übers Meer"],
-      ["🍿", "Shops und Naschereien laden zum Entdecken"]
-    ],
-    scene: "seals"
-  },
-  {
-    location: "Abflug",
+    location: "22. März",
     title: "Flug nach Phoenix",
     subtitle: "Von der Küste hinein in die Wüste!",
     emoji: "✈️",
@@ -91,7 +104,7 @@ const stops = [
     scene: "blaine"
   },
   {
-    location: "Arizona",
+    location: "23.–27. März",
     title: "Unser Haus mit Pool",
     subtitle: "Hier wohnen wir – mit Pool und Whirlpool!",
     emoji: "🏡",
@@ -104,9 +117,9 @@ const stops = [
     scene: "house"
   },
   {
-    location: "Arizona",
+    location: "28. März",
     title: "Unser Camper",
-    subtitle: "Danach geht unsere Reise auf Rädern weiter.",
+    subtitle: "Heute übernehmen wir das Wohnmobil in Phoenix.",
     emoji: "🚐",
     map: { x: 420, y: 250, label: "Camper" },
     facts: [
@@ -117,7 +130,7 @@ const stops = [
     scene: "camper"
   },
   {
-    location: "Arizona",
+    location: "28. März",
     title: "Sedona",
     subtitle: "Die roten Felsen leuchten wie Feuer.",
     emoji: "🪨",
@@ -130,9 +143,9 @@ const stops = [
     scene: "sedona"
   },
   {
-    location: "Arizona",
+    location: "28.–30. März",
     title: "Grand Canyon",
-    subtitle: "Ein riesiger Krater in der Erde!",
+    subtitle: "Zwei Nächte am South Rim im Mather Campground.",
     emoji: "⛰️",
     map: { x: 425, y: 145, label: "Grand Canyon" },
     facts: [
@@ -143,15 +156,119 @@ const stops = [
     scene: "canyon"
   },
   {
-    location: "Kalifornien",
+    location: "Williams",
+    title: "Bearizona",
+    subtitle: "Wildtiere aus dem Auto entdecken!",
+    emoji: "🐻",
+    map: { x: 420, y: 155, label: "Bearizona" },
+    facts: [
+      ["🐻", "Bären und viele andere Tiere beobachten"],
+      ["🚗", "Mit dem Fahrzeug durch den Wildpark fahren"],
+      ["🐺", "In der Fußgängerzone gibt es noch mehr Tiere"]
+    ],
+    scene: "bearizona"
+  },
+  {
+    location: "Williams",
+    title: "Canyon Coaster",
+    subtitle: "Eine rasante Bahn in den Bergen!",
+    emoji: "🎢",
+    map: { x: 415, y: 160, label: "Canyon Coaster" },
+    facts: [
+      ["🎢", "Die Sommerrodelbahn fährt bergab"],
+      ["🛞", "Jede Fahrt kann selbst gebremst werden"],
+      ["🏔️", "Zwischen Bäumen und Felsen unterwegs"]
+    ],
+    scene: "coaster"
+  },
+  {
+    location: "Route 66",
+    title: "Seligman",
+    subtitle: "Eine kleine Stadt voller alter Autogeschichte.",
+    emoji: "🚦",
+    map: { x: 438, y: 178, label: "Seligman" },
+    facts: [
+      ["🛣️", "Wir fahren auf der historischen Route 66"],
+      ["🚗", "Oldtimer und Straßenkunst warten"],
+      ["🍦", "Eine schöne Pause unterwegs"]
+    ],
+    scene: "route66"
+  },
+  {
+    location: "30.–31. März",
+    title: "Kingman KOA",
+    subtitle: "Eine gebuchte Nacht auf dem Reiseplatz.",
+    emoji: "⛺",
+    map: { x: 460, y: 205, label: "Kingman" },
+    facts: [
+      ["⛺", "3820 N Roosevelt St"],
+      ["🎡", "Spielplatz, Minigolf und Kinderzug"],
+      ["🌙", "Eine Nacht vor der Weiterfahrt"]
+    ],
+    scene: "camper"
+  },
+  {
+    location: "Route 66",
+    title: "Oatman",
+    subtitle: "Freilaufende Esel in einer alten Bergbaustadt!",
+    emoji: "🐴",
+    map: { x: 480, y: 222, label: "Oatman" },
+    facts: [
+      ["🐴", "Esel laufen frei durch den Ortskern"],
+      ["🏚️", "Die Holzhäuser wirken wie aus dem Wilden Westen"],
+      ["🛍️", "Kleine Geschäfte laden zum Stöbern"]
+    ],
+    scene: "oatman"
+  },
+  {
+    location: "31. März–2. April",
+    title: "Joshua Tree",
+    subtitle: "Zwei Nächte am Black Rock Campground.",
+    emoji: "🌵",
+    map: { x: 520, y: 260, label: "Black Rock" },
+    facts: [
+      ["⛺", "Black Rock auf der Nordwestseite"],
+      ["🔋", "Kein Stromanschluss am Platz"],
+      ["⏰", "Der Generator darf nur in drei Zeitfenstern laufen"]
+    ],
+    scene: "joshua"
+  },
+  {
+    location: "2. April",
+    title: "Dockweiler RV Park",
+    subtitle: "Am Pazifik übernachten wir in Playa del Rey.",
+    emoji: "🏖️",
+    map: { x: 330, y: 292, label: "Dockweiler" },
+    facts: [
+      ["🌊", "Der Strand liegt direkt am Wohnmobilplatz"],
+      ["🌅", "Mit etwas Glück sehen wir Sonnenuntergang"],
+      ["🛏️", "Hier verbringen wir die letzte Nacht"]
+    ],
+    scene: "wharf"
+  },
+  {
+    location: "2.–3. April",
+    title: "California Science Center",
+    subtitle: "Das Space Shuttle Endeavour steht senkrecht!",
+    emoji: "🚀",
+    map: { x: 345, y: 302, label: "Science Center" },
+    facts: [
+      ["🚀", "Die einzige komplette Shuttle-Konfiguration"],
+      ["🎫", "Dauerausstellungen sind frei"],
+      ["📅", "Ein Zeitfenster für das Air and Space Center reservieren"]
+    ],
+    scene: "science"
+  },
+  {
+    location: "Los Angeles",
     title: "Los Angeles",
-    subtitle: "Am Ende warten Sonne und Hollywood.",
+    subtitle: "Am 2. April endet die Camperreise – am 3. April geht der Rückflug.",
     emoji: "🌴",
     map: { x: 315, y: 290, label: "Los Angeles" },
     facts: [
       ["🌴", "Palmengassen führen zum Meer"],
-      ["🎬", "Hier werden viele Filme gemacht"],
-      ["🏖️", "Mit etwas Zeit geht es an den Strand"]
+      ["🚀", "Das California Science Center haben wir besucht"],
+      ["✈️", "Der Rückflug startet am 3. April"]
     ],
     scene: "la"
   }
@@ -308,6 +425,82 @@ const scenes = {
       <path d="M185 324 Q215 245 260 238 Q305 245 335 324Z" fill="#76513d"/>
       <path d="M60 250 Q210 220 340 244" fill="none" stroke="#ed9b68" stroke-width="7"/>
     </svg>`,
+  science: () => `
+    <svg viewBox="0 0 520 350" aria-label="Science Center und Space Shuttle">
+      <rect x="35" y="32" width="450" height="292" rx="145" fill="#b8dde5"/>
+      <circle cx="405" cy="92" r="38" fill="#ffd264"/>
+      <rect x="95" y="150" width="330" height="150" rx="16" fill="#f7f0d7"/>
+      <rect x="130" y="185" width="260" height="115" rx="10" fill="#79b1be"/>
+      <g transform="translate(260 205) rotate(-18)">
+        <path d="M-98 8 Q-25 -12 70 -8 L98 8 L72 24 L-70 22Z" fill="#fff"/>
+        <path d="M-80 22 L-58 70 L-38 22Z M60 22 L78 70 L96 22Z" fill="#ef8e5b"/>
+      </g>
+      <text x="260" y="320" text-anchor="middle" font-size="18" font-family="Georgia" fill="#173f49">SCIENCE CENTER</text>
+    </svg>`,
+  bearizona: () => `
+    <svg viewBox="0 0 520 350" aria-label="Bären und Wildtiere bei Bearizona">
+      <rect x="35" y="32" width="450" height="292" rx="145" fill="#cce5d5"/>
+      ${cactus(80, 245, .75)}
+      ${tree(425, 220, 1)}
+      <path d="M35 275 Q260 225 485 275 L485 324 L35 324Z" fill="#b68d60"/>
+      <g transform="translate(210 150)">
+        <ellipse cx="50" cy="95" rx="78" ry="58" fill="#76513d"/>
+        <circle cx="50" cy="28" r="48" fill="#76513d"/>
+        <circle cx="24" cy="20" r="7" fill="#173f49"/>
+        <circle cx="76" cy="20" r="7" fill="#173f49"/>
+        <circle cx="50" cy="55" r="18" fill="#a98968"/>
+        <ellipse cx="50" cy="58" rx="7" ry="5" fill="#173f49"/>
+      </g>
+    </svg>`,
+  coaster: () => `
+    <svg viewBox="0 0 520 350" aria-label="Canyon Coaster in Williams">
+      <rect x="35" y="32" width="450" height="292" rx="145" fill="#bcdde1"/>
+      ${tree(95, 210, .8)}
+      ${tree(430, 205, .9)}
+      <path d="M35 270 Q260 190 485 270 L485 324 L35 324Z" fill="#9a704f"/>
+      <path d="M90 260 Q220 185 430 240" fill="none" stroke="#ef8e5b" stroke-width="12"/>
+      <g transform="translate(260 210) rotate(10)">
+        <rect x="-42" y="-18" width="84" height="36" rx="18" fill="#fff4c9" stroke="#173f49" stroke-width="5"/>
+        <circle cx="-25" cy="22" r="9" fill="#173f49"/>
+        <circle cx="25" cy="22" r="9" fill="#173f49"/>
+      </g>
+    </svg>`,
+  route66: () => `
+    <svg viewBox="0 0 520 350" aria-label="Route 66 in Seligman">
+      <rect x="35" y="32" width="450" height="292" rx="145" fill="#f2d39b"/>
+      <circle cx="410" cy="95" r="42" fill="#ffd264"/>
+      <path d="M35 250 Q260 220 485 250 L485 324 L35 324Z" fill="#b68d60"/>
+      <path d="M95 324 Q220 250 270 324" fill="none" stroke="#fff" stroke-width="8"/>
+      <rect x="125" y="165" width="270" height="85" rx="8" fill="#ef8e5b"/>
+      <rect x="145" y="185" width="230" height="65" rx="5" fill="#f7edcf"/>
+      <text x="260" y="225" text-anchor="middle" font-size="22" font-weight="bold" fill="#173f49">ROUTE 66</text>
+    </svg>`,
+  oatman: () => `
+    <svg viewBox="0 0 520 350" aria-label="Esel in Oatman">
+      <rect x="35" y="32" width="450" height="292" rx="145" fill="#cce5d5"/>
+      <circle cx="410" cy="100" r="38" fill="#ffd264"/>
+      <rect x="85" y="155" width="350" height="145" rx="10" fill="#d39b65"/>
+      <rect x="115" y="190" width="290" height="110" rx="8" fill="#a56d47"/>
+      <g transform="translate(205 170)">
+        <ellipse cx="60" cy="95" rx="58" ry="38" fill="#7a6a64"/>
+        <circle cx="105" cy="55" r="35" fill="#7a6a64"/>
+        <path d="M95 25 L82 -5 L108 22Z M120 22 L138 -5 L130 30Z" fill="#7a6a64"/>
+        <rect x="103" y="52" width="8" height="20" fill="#a99a93"/>
+      </g>
+    </svg>`,
+  joshua: () => `
+    <svg viewBox="0 0 520 350" aria-label="Joshua Tree am Black Rock">
+      <rect x="35" y="32" width="450" height="292" rx="145" fill="#bcdde1"/>
+      <circle cx="400" cy="95" r="38" fill="#ffd264"/>
+      ${cactus(100, 190, 1)}
+      ${cactus(390, 210, .8)}
+      <path d="M35 275 Q260 220 485 275 L485 324 L35 324Z" fill="#b68d60"/>
+      <g transform="translate(235 190)">
+        <rect x="0" y="20" width="150" height="95" rx="12" fill="#fff4c9" stroke="#173f49" stroke-width="5"/>
+        <circle cx="36" cy="115" r="18" fill="#173f49"/>
+        <circle cx="115" cy="115" r="18" fill="#173f49"/>
+      </g>
+    </svg>`,
   la: () => `
     <svg viewBox="0 0 520 350" aria-label="Los Angeles mit Palmen">
       <rect x="35" y="32" width="450" height="292" rx="145" fill="#bfe1e5"/>
@@ -445,7 +638,9 @@ function render() {
   const mapY = (stop.map.y / 430) * 100;
   mapPin.style.left = `${mapX}%`;
   mapPin.style.top = `${mapY}%`;
-  mapTitle.textContent = current < 4 ? "San Francisco entdecken" : "Auf dem Weg durch den Westen";
+  mapTitle.textContent = current < 6
+    ? "San Francisco und Phoenix"
+    : "Auf dem Weg durch den Westen";
   mapStatus.textContent = stop.location;
   localStorage.setItem("roadtrip-position", String(current));
 }
